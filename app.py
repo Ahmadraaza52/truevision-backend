@@ -9,8 +9,7 @@ app = Flask(__name__)
 CORS(app)
 
 # Model path - will auto-download on first run
-MODEL_PATH = "./checkpoint-1883"
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+MODEL_PATH = "Ahmadraaza52/Ahmad-vit-deepfake"device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 model = None
 processor = None
